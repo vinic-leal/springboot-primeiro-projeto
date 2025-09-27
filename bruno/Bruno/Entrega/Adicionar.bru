@@ -1,0 +1,29 @@
+meta {
+  name: Adicionar
+  type: http
+  seq: 4
+}
+
+post {
+  url: http://localhost:8080/api/entrega
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+      "cliente":{
+          "id": 1
+      },
+  
+      "destinatario":{
+          "nome": "Ricardo Silva",
+          "logradouro": "Rua das Bananeiras",
+          "numero": "222",
+          "complemento": "Quadra 03",
+          "bairro": "Bandeirantes"
+      },
+      
+      "taxa": 89.90
+  }
+}

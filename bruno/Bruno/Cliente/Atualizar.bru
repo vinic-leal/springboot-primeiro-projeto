@@ -1,0 +1,19 @@
+meta {
+  name: Atualizar
+  type: http
+  seq: 5
+}
+
+put {
+  url: http://localhost:8080/api/cliente/1
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "nome": "João da Silva",
+    "email": "joao@exemplo.com",
+    "telefone": "99888887777"
+  }
+}

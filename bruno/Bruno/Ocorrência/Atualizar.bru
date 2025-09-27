@@ -1,0 +1,17 @@
+meta {
+  name: Atualizar
+  type: http
+  seq: 4
+}
+
+put {
+  url: http://localhost:8080/api/ocorrencia/1
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "descricao":"teste de edição 2"
+  }
+}

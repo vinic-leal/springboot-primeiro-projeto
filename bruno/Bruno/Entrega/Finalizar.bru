@@ -1,0 +1,29 @@
+meta {
+  name: Finalizar
+  type: http
+  seq: 5
+}
+
+put {
+  url: http://localhost:8080/api/entrega/finalizar/1
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+      "cliente":{
+          "id": 1
+      },
+  
+      "destinatario":{
+          "nome": "Ricardo Silva",
+          "logradouro": "Rua das Bananeiras",
+          "numero": "222",
+          "complemento": "Quadra 03",
+          "bairro": "Bandeirantes"
+      },
+      
+      "taxa": 459.90
+  }
+}

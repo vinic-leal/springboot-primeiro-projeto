@@ -1,0 +1,19 @@
+meta {
+  name: Adicionar
+  type: http
+  seq: 4
+}
+
+post {
+  url: http://localhost:8080/api/cliente
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "nome": "João da Silva",
+    "email": "joao@exemplo.com",
+    "telefone": "67999999999"
+  }
+}

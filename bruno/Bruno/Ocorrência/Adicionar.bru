@@ -1,0 +1,17 @@
+meta {
+  name: Adicionar
+  type: http
+  seq: 2
+}
+
+post {
+  url: http://localhost:8080/api/ocorrencia/entrega/1
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+      "descricao": "Objeto encaminhado para central de distribuição de Bandeirantes."
+  }
+}
